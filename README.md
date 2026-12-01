@@ -50,6 +50,8 @@ Works with a variety of light strips supported by NeoPixelBus.
 
 ## Interconnects
 
+<img src="images/Sunrise wiring diagram.jpg" alt="Wiring diagram" width="500">
+
 ### Power
 
 | From | To | Notes |
